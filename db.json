@@ -1,0 +1,340 @@
+{
+  "accounts": [
+    {
+      "id": "101",
+      "userId": "1",
+      "accountNumber": "PK10001",
+      "accountType": "Savings",
+      "balance": 50000,
+      "salary": 80000,
+      "status": "Active",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "102",
+      "userId": "1",
+      "accountNumber": "PK10002",
+      "accountType": "Current",
+      "balance": 120000,
+      "salary": 80000,
+      "status": "Active",
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "103",
+      "userId": "2",
+      "accountNumber": "PK10003",
+      "accountType": "Savings",
+      "balance": 75000,
+      "salary": 90000,
+      "status": "Active",
+      "createdAt": "2024-02-01"
+    },
+    {
+      "id": "104",
+      "userId": "3",
+      "accountNumber": "PK10004",
+      "accountType": "Current",
+      "balance": 95000,
+      "salary": 85000,
+      "status": "Active",
+      "createdAt": "2024-02-15"
+    },
+    {
+      "id": "d8ed",
+      "userId": "d49c",
+      "accountNumber": "PK10001",
+      "accountType": "Current",
+      "balance": 6677,
+      "status": "Active",
+      "createdAt": "2026-01-04"
+    },
+    {
+      "id": "b190",
+      "userId": "d49c",
+      "accountNumber": "PK10002",
+      "accountType": "Savings",
+      "balance": 700000,
+      "status": "Active",
+      "createdAt": "2026-01-04"
+    },
+    {
+      "id": "f406",
+      "userId": "78e9",
+      "accountNumber": "PK10001",
+      "accountType": "Current",
+      "balance": 4557,
+      "status": "Active",
+      "createdAt": "2026-01-04"
+    },
+    {
+      "id": "03e7",
+      "userId": "78e9",
+      "accountNumber": "PK10002",
+      "accountType": "Current",
+      "balance": 7932,
+      "status": "Active",
+      "createdAt": "2026-01-04"
+    },
+    {
+      "id": "a6ce",
+      "userId": "d49c",
+      "accountNumber": "PK10003",
+      "accountType": "Current",
+      "balance": 4655,
+      "status": "Active",
+      "createdAt": "2026-01-05"
+    },
+    {
+      "id": "670f",
+      "userId": "d49c",
+      "accountNumber": "PK10004",
+      "accountType": "Savings",
+      "balance": 5777,
+      "status": "Active",
+      "createdAt": "2026-01-05"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Ali Ahmed",
+      "email": "ali@bank.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "name": "Sara Khan",
+      "email": "sara@bank.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "name": "Ahmed Hassan",
+      "email": "ahmed@bank.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "d49c",
+      "name": "AliAbbas",
+      "email": "aliabbas56715180@gmail.com",
+      "password": "876876",
+      "confirmPassword": "543543",
+      "role": "user",
+      "phone": "03235992280",
+      "address": "Sher Shah Multan\n",
+      "security": {
+        "twoFA": false
+      }
+    },
+    {
+      "id": "78e9",
+      "name": "AliAbbas",
+      "email": "tayyab.hafeez@s.org",
+      "password": "543543",
+      "confirmPassword": "543543",
+      "role": "user"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1",
+      "accountNumber": "PK10001",
+      "fromAccount": "PK10001",
+      "toAccount": "PK10002",
+      "type": "transfer",
+      "amount": 5000,
+      "date": "2025-01-01"
+    },
+    {
+      "id": "2",
+      "accountNumber": "PK10002",
+      "type": "deposit",
+      "amount": 10000,
+      "date": "2025-01-02"
+    },
+    {
+      "id": "3",
+      "accountNumber": "PK10001",
+      "type": "withdraw",
+      "amount": 2000,
+      "date": "2025-01-03"
+    },
+    {
+      "id": "4",
+      "accountNumber": "PK10003",
+      "fromAccount": "PK10003",
+      "toAccount": "PK10001",
+      "type": "transfer",
+      "amount": 8000,
+      "date": "2025-01-04"
+    },
+    {
+      "id": "5",
+      "accountNumber": "PK10002",
+      "type": "deposit",
+      "amount": 15000,
+      "date": "2025-01-05"
+    },
+    {
+      "id": "6",
+      "accountNumber": "PK10001",
+      "type": "withdraw",
+      "amount": 3000,
+      "date": "2025-01-06"
+    },
+    {
+      "id": "7",
+      "accountNumber": "PK10002",
+      "fromAccount": "PK10002",
+      "toAccount": "PK10003",
+      "type": "transfer",
+      "amount": 12000,
+      "date": "2025-01-07"
+    },
+    {
+      "id": "8",
+      "accountNumber": "PK10003",
+      "type": "deposit",
+      "amount": 7000,
+      "date": "2025-01-08"
+    },
+    {
+      "id": "9",
+      "accountNumber": "PK10001",
+      "type": "withdraw",
+      "amount": 1500,
+      "date": "2025-01-09"
+    },
+    {
+      "id": "10",
+      "accountNumber": "PK10002",
+      "fromAccount": "PK10002",
+      "toAccount": "PK10001",
+      "type": "transfer",
+      "amount": 6000,
+      "date": "2025-01-10"
+    },
+    {
+      "id": "11",
+      "accountNumber": "PK10003",
+      "type": "deposit",
+      "amount": 9000,
+      "date": "2025-01-11"
+    },
+    {
+      "id": "12",
+      "accountNumber": "PK10001",
+      "type": "withdraw",
+      "amount": 2500,
+      "date": "2025-01-12"
+    },
+    {
+      "id": "13",
+      "accountNumber": "PK10003",
+      "fromAccount": "PK10003",
+      "toAccount": "PK10002",
+      "type": "transfer",
+      "amount": 4000,
+      "date": "2025-01-13"
+    },
+    {
+      "id": "14",
+      "accountNumber": "PK10002",
+      "type": "deposit",
+      "amount": 11000,
+      "date": "2025-01-14"
+    },
+    {
+      "id": "15",
+      "accountNumber": "PK10001",
+      "type": "withdraw",
+      "amount": 1800,
+      "date": "2025-01-15"
+    },
+    {
+      "id": "acda",
+      "accountNumber": "PK10001",
+      "type": "deposit",
+      "amount": 789,
+      "date": "2026-01-04"
+    },
+    {
+      "id": "1767550118481",
+      "fromAccount": "PK10001",
+      "toAccount": "PK10002",
+      "type": "transfer",
+      "amount": 788,
+      "date": "2026-01-04"
+    },
+    {
+      "id": "1767550318903",
+      "fromAccount": "PK10001",
+      "toAccount": "PK10002",
+      "type": "transfer",
+      "amount": 444,
+      "date": "2026-01-04"
+    },
+    {
+      "id": "fcd9",
+      "accountNumber": "PK10001",
+      "type": "deposit",
+      "amount": 111,
+      "date": "2026-01-04"
+    },
+    {
+      "id": "1767550480693",
+      "fromAccount": "PK10001",
+      "toAccount": "PK10003",
+      "type": "transfer",
+      "amount": 222,
+      "date": "2026-01-04"
+    },
+    {
+      "id": "3ace",
+      "accountNumber": "PK10001",
+      "type": "deposit",
+      "amount": 122,
+      "date": "2026-01-05"
+    },
+    {
+      "id": "1767601443810",
+      "accountNumber": "PK10003",
+      "type": "withdraw",
+      "amount": 3333,
+      "date": "2026-01-05"
+    },
+    {
+      "id": "1767601590664",
+      "fromAccount": "PK10001",
+      "toAccount": "PK10003",
+      "type": "transfer",
+      "amount": 111,
+      "date": "2026-01-05"
+    },
+    {
+      "id": "1767604870827",
+      "accountNumber": "PK10002",
+      "type": "withdraw",
+      "amount": 66666,
+      "date": "2026-01-05"
+    },
+    {
+      "id": "90f6",
+      "accountNumber": "PK10004",
+      "type": "deposit",
+      "amount": 222,
+      "date": "2026-01-05"
+    },
+    {
+      "id": "3838",
+      "accountNumber": "PK10003",
+      "type": "deposit",
+      "amount": 100,
+      "date": "2026-01-05"
+    }
+  ]
+}
